@@ -1,0 +1,44 @@
+.cssForLoginPage {
+  overflow: auto;
+  background-color: rgb(239, 242, 242);
+  color: rgb(225, 232, 226);
+  font-size: 5vw;
+  box-shadow: 0px 0px 21px 4px rgba(0, 0, 0, 0.1);
+}
+
+.spinner {
+  margin: 20px 0;
+  font-size: 30px;
+  color: #333;
+}
+
+.spinner:before {
+  content: "";
+  box-sizing: border-box;
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 10px solid blue;
+  border-top-color: transparent;
+  animation: spinner 0.6s linear infinite;
+}
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .cssForLoginPage {
+    font-size: 4vw; /* Adjust font size for smaller screens */
+  }
+}
+
+@media (max-width: 400px) {
+  .cssForLoginPage {
+    font-size: 3.5vw; /* Further adjust for very small screens */
+  }
+}
