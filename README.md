@@ -20,7 +20,8 @@ A full-stack Point of Sale application for managing inventory, customers and sal
 
 
 ### Sales Report
-![Sales Report](report.png)
+<img width="1887" height="905" alt="image" src="https://github.com/user-attachments/assets/7df3cc81-e9e8-4be6-af02-a99bf32acc60" />
+
 ## Features
 
 **Authentication and security**
