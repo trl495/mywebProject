@@ -7,16 +7,16 @@ A full-stack Point of Sale application for managing inventory, customers and sal
 ## Screenshots
 
 ### Login
-<img width="1801" height="876" alt="image" src="https://github.com/user-attachments/assets/edce86d4-882b-45db-8e0f-60814afba03d" />
-<img width="1801" height="832" alt="image" src="https://github.com/user-attachments/assets/9def659f-fa48-48ed-997c-534bc10ff275" />
+<img width="1801" height="730" alt="image" src="https://github.com/user-attachments/assets/edce86d4-882b-45db-8e0f-60814afba03d" />
+<img width="1801" height="730" alt="image" src="https://github.com/user-attachments/assets/9def659f-fa48-48ed-997c-534bc10ff275" />
 
 ### Items
-<img width="1801" height="896" alt="image" src="https://github.com/user-attachments/assets/d1eabf90-627d-4636-aa2d-f37f8a53e7e0" />
+<img width="1801" height="730" alt="image" src="https://github.com/user-attachments/assets/d1eabf90-627d-4636-aa2d-f37f8a53e7e0" />
 
 
 ### New Sale
-<img width="1882" height="851" alt="image" src="https://github.com/user-attachments/assets/3438dfc3-13c8-42b0-8bea-28ea46250eab" />
-<img width="1901" height="862" alt="image" src="https://github.com/user-attachments/assets/77a020c0-1371-4f51-83c3-346792e0519b" />
+
+<img width="1801" height="730" alt="image" src="https://github.com/user-attachments/assets/77a020c0-1371-4f51-83c3-346792e0519b" />
 
 
 ### Sales Report
