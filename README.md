@@ -15,7 +15,9 @@ A full-stack Point of Sale application for managing inventory, customers and sal
 
 
 ### New Sale
-![New Sale](sale.png)
+<img width="1882" height="851" alt="image" src="https://github.com/user-attachments/assets/3438dfc3-13c8-42b0-8bea-28ea46250eab" />
+<img width="1901" height="862" alt="image" src="https://github.com/user-attachments/assets/77a020c0-1371-4f51-83c3-346792e0519b" />
+
 
 ### Sales Report
 ![Sales Report](report.png)
