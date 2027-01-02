@@ -4,7 +4,21 @@ A full-stack Point of Sale application for managing inventory, customers and sal
 
 - **Backend:** Spring Boot 3.3.3, Java 17, MySQL (repo root)
 - **Frontend:** React + TypeScript + Vite, Material-UI (`frontend/` folder)
+## Screenshots
 
+### Login
+<img width="1801" height="876" alt="image" src="https://github.com/user-attachments/assets/edce86d4-882b-45db-8e0f-60814afba03d" />
+<img width="1801" height="832" alt="image" src="https://github.com/user-attachments/assets/9def659f-fa48-48ed-997c-534bc10ff275" />
+
+### Items
+<img width="1801" height="896" alt="image" src="https://github.com/user-attachments/assets/d1eabf90-627d-4636-aa2d-f37f8a53e7e0" />
+
+
+### New Sale
+![New Sale](sale.png)
+
+### Sales Report
+![Sales Report](report.png)
 ## Features
 
 **Authentication and security**
