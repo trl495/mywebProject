@@ -12,12 +12,11 @@ public class SaledItem {
 
     private String itemName;
     private String category;
-    private double price;          // Price per unit
-    private int stock;            // Available stock
-    private int quantity;         // Quantity sold
-    private int saledItemAmount;  // Amount for this sold item (can be calculated)
+    private double price;          // Price per unit (DB item price — server set pannum)
+    private int stock;             // Stock snapshot at sale time
+    private int quantity;          // Quantity sold
+    private double saledItemAmount; // FIX: int → double (decimal amounts safe)
 
-    // Getters and Setters
     public UUID getId() {
         return id;
     }
@@ -66,18 +65,15 @@ public class SaledItem {
         this.quantity = quantity;
     }
 
-    public int getSaledItemAmount() {
+    public double getSaledItemAmount() {
         return saledItemAmount;
     }
 
-    public void setSaledItemAmount(int saledItemAmount) {
+    public void setSaledItemAmount(double saledItemAmount) {
         this.saledItemAmount = saledItemAmount;
     }
 
-    // Method to calculate total price for the sold item
     public double getTotalPrice() {
-        return quantity * price;  // Calculate total price based on quantity sold
+        return quantity * price;
     }
-
-    // Optionally add toString, hashCode, and equals methods if needed
 }
